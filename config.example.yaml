@@ -1,0 +1,53 @@
+# 多平台文章发布工具 配置文件
+# 复制此文件为 config.yaml 并填入你的 API 密钥
+
+# Google Blogger
+blogger:
+  enabled: false
+  credentials_file: "credentials.json"  # GCP OAuth 客户端凭据文件
+  blog_id: ""                            # 你的 Blog ID
+
+# 微博
+weibo:
+  enabled: false
+  app_key: ""
+  app_secret: ""
+  redirect_uri: "https://api.weibo.com/oauth2/default.html"
+  access_token: ""                       # OAuth 获取后填入
+
+# 微信公众号
+wechat:
+  enabled: false
+  app_id: ""
+  app_secret: ""
+
+# Twitter/X
+twitter:
+  enabled: false
+  api_key: ""
+  api_secret: ""
+  access_token: ""
+  access_token_secret: ""
+  bearer_token: ""
+
+# 百度贴吧 (浏览器自动化)
+tieba:
+  enabled: false
+  forum_name: ""                         # 目标贴吧名称
+  cookie_file: "tieba_cookies.json"      # 保存的登录 Cookie
+
+# 抖音 (浏览器自动化)
+douyin:
+  enabled: false
+  cookie_file: "douyin_cookies.json"
+
+# QQ空间 (浏览器自动化)
+qq:
+  enabled: false
+  cookie_file: "qq_cookies.json"
+
+# 通用设置
+settings:
+  headless: true                         # 浏览器自动化是否无头模式
+  timeout: 30                            # 操作超时秒数
+  retry_count: 2                         # 失败重试次数

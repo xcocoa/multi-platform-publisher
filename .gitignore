@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+.venv/
+
+# Config with secrets
+config.yaml
+
+# Cookie files (contain login sessions)
+*_cookies.json
+
+# Debug/temp files
+*.png
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright-report/
+test-results/
+
+# .gitkeep placeholder files
+!.gitkeep
